@@ -1,6 +1,6 @@
 # RDP Brute-Force Detection with Wazuh + Sysmon
 
-**Project 1** in a hands-on home SOC lab series. This project builds **host-based** detection using Wazuh and Sysmon on a Windows 10 endpoint, and validates it by performing a real RDP brute-force attack from Kali against the endpoint and confirming the resulting failed and successful logons are correctly detected and alerted on in the Wazuh SIEM dashboard.
+a hands-on home SOC lab series. This project builds **host-based** detection using Wazuh and Sysmon on a Windows 10 endpoint, and validates it by performing a real RDP brute-force attack from Kali against the endpoint and confirming the resulting failed and successful logons are correctly detected and alerted on in the Wazuh SIEM dashboard.
 
 > This is the first project in the series. Project 2 (see the [suricata-wazuh-ids-lab](../suricata-wazuh-ids-lab) repo) builds on this by shifting to **network-based** detection with Suricata, watching the traffic itself rather than endpoint logs.
 
