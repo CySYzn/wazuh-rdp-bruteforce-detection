@@ -13,7 +13,7 @@ a hands-on home SOC lab series. This project builds **host-based** detection usi
 | Kali Linux | Attacker | `10.37.1.115/24` |
 | Ubuntu 24.04 | Wazuh Server | `10.37.1.116/24` |
 | Windows 10 | Victim (Wazuh Agent + Sysmon) | `10.37.1.113/24` |
-| Metasploitable2 | Victim 2 (Project 2 target) | `10.37.1.114/24` |
+
 
 All machines run in VirtualBox on an **Internal Network** named `SOClab` (`10.37.1.0/24`). The Windows 10 endpoint runs the Wazuh agent alongside Sysmon for enhanced Windows event logging, forwarding logs to the Wazuh manager on the Ubuntu server for analysis and alerting.
 
